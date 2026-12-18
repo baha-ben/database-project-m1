@@ -1,0 +1,23 @@
+
+{
+  "tables": [
+    {
+      "table_name": "Employee",
+      "file_name": "Employee.dat",
+      "fields": [
+        {"name": "id", "type": "int"},
+        {"name": "name", "type": "char(20)"},
+        {"name": "salary", "type": "float"}
+      ]
+    },
+    {
+      "table_name": "Dept",
+      "file_name": "Dept.dat",
+      "fields": [
+        {"name": "id", "type": "int"},
+        {"name": "name", "type": "char(20)"},
+        {"name": "Location", "type": "varchar(40)"}
+      ]
+    }
+  ]
+}
